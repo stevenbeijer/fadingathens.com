@@ -948,6 +948,23 @@ a.av-btn{display:inline-block;text-decoration:none}
 .pc-pick button:hover{border-color:var(--ink)}
 .pc-pick button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--plaster)}
 </style>
+<style>
+/* plainer, less templated look (30 Nov): no red italic accents, no tracked small caps, no helper notes or arrows */
+/* 1 hero: plain statement, no red italic accent words, quieter kicker */
+.hero-text .greek{letter-spacing:0!important;text-transform:none!important;font-size:16px!important;color:var(--muted)!important;font-style:italic}
+.statement{font-size:clamp(30px,4.2vw,56px)!important;line-height:1.08!important}
+.statement em,.statement-gr em{font-style:normal!important;color:inherit!important}
+/* 2 section heads: plain sentence-case titles, no tracked small caps, no helper notes */
+.section-head h2,.reel-head h2,.follow h2,.about h2{font-size:22px!important;letter-spacing:-.01em!important;text-transform:none!important;font-weight:650!important}
+.section-head .sh-gr,.reel-head .gr{font-size:16px!important;letter-spacing:0!important;text-transform:none!important;font-style:italic}
+/* 3 series lines: no 01/02 counters, normal case */
+.series-title h3{font-size:16px!important;letter-spacing:0!important;text-transform:none!important;font-weight:600!important}
+.series-title h3::before{content:none!important}
+.series-title .gr{font-size:15px!important;letter-spacing:0!important;text-transform:none!important;font-style:italic}
+/* 4 buttons: plain square-ish buttons, chips as plain text */
+.cta,.ig-follow,.ig-pill{border-radius:3px!important}
+.chip{border-radius:2px!important}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="fa-logo" viewBox="0 0 1197 1628"><path d="M0 0 C4.018 1.495 5.28 3.654 7.328 7.336 C7.955 8.448 8.581 9.561 9.227 10.707 C9.901 11.93 10.576 13.152 11.25 14.375 C11.96 15.643 12.671 16.909 13.383 18.176 C14.862 20.808 16.336 23.444 17.807 26.081 C21.158 32.081 24.582 38.038 28 44 C29.334 46.333 30.667 48.666 32 51 C32.667 52.167 33.333 53.333 34 54.5 C67 112.25 100 170 326 565.5 C326.33 566.077 326.66 566.655 327 567.25 C327.667 568.417 328.334 569.585 329.001 570.752 C330.661 573.656 332.32 576.561 333.98 579.465 C337.065 584.862 340.149 590.26 343.23 595.659 C344.663 598.17 346.096 600.68 347.53 603.19 C348.523 604.931 349.517 606.673 350.51 608.414 C354.122 614.74 357.766 621.045 361.456 627.325 C362.955 629.923 364.395 632.544 365.812 635.188 C368.838 640.793 372.081 646.261 375.327 651.741 C378.116 656.462 380.782 661.231 383.375 666.062 C385.509 669.92 387.754 673.707 390 677.5 C393.238 682.966 396.371 688.464 399.375 694.062 C401.509 697.92 403.754 701.707 406 705.5 C409.238 710.966 412.371 716.464 415.375 722.062 C417.509 725.92 419.754 729.707 422 733.5 C425.238 738.966 428.371 744.464 431.375 750.062 C433.509 753.92 435.754 757.707 438 761.5 C441.238 766.966 444.371 772.464 447.375 778.062 C449.509 781.92 451.754 785.707 454 789.5 C457.238 794.966 460.371 800.464 463.375 806.062 C465.509 809.92 467.754 813.707 470 817.5 C473.238 822.966 476.371 828.464 479.375 834.062 C481.509 837.92 483.754 841.707 486 845.5 C489.238 850.966 492.371 856.464 495.375 862.062 C497.509 865.92 499.754 869.707 502 873.5 C505.238 878.966 508.371 884.464 511.375 890.062 C513.509 893.92 515.754 897.707 518 901.5 C521.238 906.966 524.371 912.464 527.375 918.062 C529.509 921.92 531.754 925.707 534 929.5 C537.238 934.966 540.371 940.464 543.375 946.062 C545.509 949.92 547.754 953.707 550 957.5 C553.296 963.065 556.501 968.658 559.551 974.363 C561.807 978.469 564.246 982.466 566.68 986.469 C568 989 568 989 568 992 C564.969 993.515 561.831 993.135 558.506 993.124 C557.719 993.125 556.931 993.127 556.12 993.128 C553.449 993.131 550.778 993.127 548.106 993.123 C546.177 993.124 544.247 993.125 542.318 993.127 C536.97 993.13 531.622 993.126 526.274 993.122 C520.473 993.119 514.673 993.121 508.872 993.123 C498.02 993.125 487.168 993.123 476.316 993.118 C466.057 993.114 455.799 993.113 445.54 993.113 C445.196 993.113 445.196 993.113 443.451 993.113 C439.937 993.113 436.422 993.114 432.908 993.114 C407.444 993.115 381.981 993.112 356.517 993.106 C331.293 993.1 306.069 993.096 280.845 993.095 C280.062 993.095 279.279 993.095 278.472 993.095 C271.323 993.094 264.173 993.094 257.024 993.094 C239.25 993.093 221.475 993.092 203.701 993.091 C202.891 993.091 202.082 993.091 201.248 993.091 C161.852 993.088 122.457 993.082 83.061 993.075 C69.387 993.073 55.712 993.071 42.038 993.069 C41.19 993.069 40.341 993.068 39.468 993.068 C0.057 993.062 -39.353 993.058 -78.763 993.055 C-81.321 993.055 -83.879 993.055 -86.437 993.055 C-103.388 993.053 -120.34 993.052 -137.291 993.051 C-171.021 993.048 -204.751 993.045 -238.481 993.043 C-240.087 993.042 -241.694 993.042 -243.3 993.042 C-315.634 993.036 -387.968 993.027 -460.301 993.016 C-460.64 993.016 -460.64 993.016 -462.354 993.016 C-496.236 993.011 -530.118 993.005 -564 993 C-564.936 988.973 -565.088 987.317 -562.902 983.742 C-562.434 982.958 -561.965 982.173 -561.482 981.365 C-560.972 980.543 -560.463 979.722 -559.938 978.875 C-558.905 977.157 -557.874 975.438 -556.844 973.719 C-556.346 972.898 -555.849 972.076 -555.336 971.23 C-553.791 968.651 -552.347 966.03 -550.938 963.375 C-548.001 957.911 -544.832 952.593 -541.672 947.257 C-539.377 943.373 -537.133 939.476 -535 935.5 C-532.045 929.993 -528.856 924.634 -525.672 919.258 C-523.377 915.373 -521.134 911.476 -519 907.5 C-516.045 901.993 -512.856 896.634 -509.672 891.258 C-507.377 887.373 -505.134 883.476 -503 879.5 C-500.045 873.993 -496.856 868.634 -493.672 863.258 C-491.377 859.373 -489.134 855.476 -487 851.5 C-484.045 845.993 -480.856 840.634 -477.672 835.258 C-475.377 831.373 -473.134 827.476 -471 823.5 C-468.045 817.993 -464.856 812.634 -461.672 807.258 C-459.377 803.373 -457.134 799.476 -455 795.5 C-452.045 789.993 -448.856 784.634 -445.672 779.258 C-443.377 775.373 -441.134 771.476 -439 767.5 C-436.045 761.993 -432.856 756.634 -429.672 751.258 C-427.377 747.373 -425.134 743.476 -423 739.5 C-420.045 733.993 -416.856 728.634 -413.672 723.258 C-411.377 719.373 -409.134 715.476 -407 711.5 C-404.045 705.993 -400.856 700.634 -397.672 695.258 C-395.377 691.373 -393.134 687.476 -391 683.5 C-388.045 677.993 -384.856 672.634 -381.672 667.258 C-379.377 663.373 -377.134 659.476 -375 655.5 C-372.045 649.993 -368.856 644.634 -365.672 639.258 C-363.377 635.373 -361.134 631.476 -359 627.5 C-356.045 621.993 -352.856 616.634 -349.672 611.258 C-347.377 607.373 -345.134 603.476 -343 599.5 C-340.045 593.993 -336.856 588.634 -333.672 583.258 C-331.377 579.373 -329.134 575.476 -327 571.5 C-324.045 565.993 -320.856 560.634 -317.672 555.258 C-315.377 551.373 -313.134 547.476 -311 543.5 C-308.045 537.993 -304.856 532.634 -301.672 527.258 C-299.377 523.373 -297.134 519.476 -295 515.5 C-292.045 509.993 -288.856 504.634 -285.672 499.258 C-283.377 495.373 -281.134 491.476 -279 487.5 C-276.045 481.993 -272.856 476.634 -269.672 471.258 C-267.377 467.373 -265.134 463.476 -263 459.5 C-260.045 453.993 -256.856 448.634 -253.672 443.258 C-251.377 439.373 -249.134 435.476 -247 431.5 C-244.045 425.993 -240.856 420.634 -237.672 415.258 C-235.377 411.373 -233.134 407.476 -231 403.5 C-228.045 397.993 -224.856 392.634 -221.672 387.258 C-219.377 383.373 -217.134 379.476 -215 375.5 C-212.045 369.993 -208.856 364.634 -205.672 359.258 C-203.377 355.373 -201.134 351.476 -199 347.5 C-196.045 341.993 -192.856 336.634 -189.672 331.258 C-187.377 327.373 -185.134 323.476 -183 319.5 C-180.045 313.993 -176.856 308.634 -173.672 303.258 C-171.377 299.373 -169.134 295.476 -167 291.5 C-164.045 285.993 -160.856 280.634 -157.672 275.258 C-155.377 271.373 -153.134 267.476 -151 263.5 C-148.045 257.993 -144.856 252.634 -141.672 247.258 C-139.377 243.373 -137.134 239.476 -135 235.5 C-132.045 229.993 -128.856 224.634 -125.672 219.258 C-123.377 215.373 -121.134 211.476 -119 207.5 C-116.045 201.993 -112.856 196.634 -109.672 191.258 C-107.377 187.373 -105.134 183.476 -103 179.5 C-100.045 173.993 -96.856 168.634 -93.672 163.258 C-91.377 159.373 -89.134 155.476 -87 151.5 C-84.045 145.993 -80.856 140.634 -77.672 135.258 C-75.377 131.373 -73.134 127.476 -71 123.5 C-68.045 117.993 -64.856 112.634 -61.672 107.258 C-59.377 103.373 -57.134 99.476 -55 95.5 C-52.045 89.993 -48.856 84.634 -45.672 79.258 C-43.377 75.373 -41.134 71.476 -39 67.5 C-36.045 61.993 -32.856 56.634 -29.672 51.258 C-27.377 47.373 -25.134 43.476 -23 39.5 C-20.049 34.001 -16.867 28.649 -13.685 23.282 C-10.758 18.33 -7.97 13.319 -5.25 8.25 C-3.653 5.376 -1.889 2.689 0 0 Z M-0.555 107.529 C-0.99 108.252 -1.426 108.974 -1.875 109.719 C-2.379 110.542 -2.883 111.366 -3.402 112.215 C-3.666 112.674 -3.666 112.674 -5 115 C-5.558 115.971 -6.116 116.941 -6.691 117.941 C-8.485 121.115 -10.247 124.304 -12 127.5 C-15.674 134.198 -19.397 140.734 -23.709 147.043 C-25.443 149.672 -26.832 152.411 -28.188 155.25 C-29.968 158.958 -31.848 162.495 -34 166 C-34.557 166.99 -35.114 167.98 -35.688 169 C-37.586 172.342 -39.606 175.6 -41.637 178.863 C-45.973 185.874 -50.064 193.014 -54.125 200.188 C-58.24 207.445 -62.374 214.685 -66.691 221.826 C-68.505 224.839 -70.257 227.883 -72 230.938 C-72.338 231.53 -72.677 232.122 -73.025 232.732 C-75.089 236.357 -77.093 240.01 -79.062 243.688 C-81.613 248.412 -84.436 252.911 -87.387 257.395 C-89.117 260.188 -90.534 263.06 -92 266 C-93.481 268.628 -95.021 271.22 -96.562 273.812 C-97.457 275.326 -98.352 276.839 -99.246 278.352 C-99.702 279.121 -100.158 279.891 -100.628 280.685 C-116.683 307.788 -116.683 307.788 -123.062 319.688 C-125.613 324.412 -128.436 328.911 -131.387 333.395 C-133.117 336.188 -134.534 339.06 -136 342 C-137.481 344.628 -139.021 347.22 -140.562 349.812 C-141.457 351.326 -142.352 352.839 -143.246 354.352 C-143.702 355.121 -144.158 355.891 -144.628 356.685 C-160.683 383.788 -160.683 383.788 -167.062 395.688 C-169.613 400.412 -172.436 404.911 -175.387 409.395 C-177.116 412.188 -178.535 415.06 -180 418 C-181.379 420.387 -182.773 422.759 -184.188 425.125 C-189.003 433.242 -193.698 441.427 -198.375 449.625 C-198.723 450.235 -199.071 450.845 -199.43 451.474 C-201.067 454.344 -202.703 457.214 -204.338 460.084 C-205.678 462.435 -207.02 464.784 -208.363 467.133 C-209.524 469.166 -210.672 471.206 -211.812 473.25 C-214.148 477.356 -216.738 481.297 -219.316 485.254 C-221.061 488.1 -222.512 491.013 -224 494 C-225.379 496.387 -226.773 498.759 -228.188 501.125 C-233.003 509.242 -237.698 517.427 -242.375 525.625 C-242.723 526.235 -243.071 526.845 -243.43 527.474 C-245.067 530.344 -246.703 533.214 -248.338 536.084 C-249.678 538.435 -251.02 540.784 -252.363 543.133 C-253.524 545.166 -254.672 547.206 -255.812 549.25 C-258.148 553.356 -260.738 557.297 -263.316 561.254 C-265.061 564.1 -266.512 567.013 -268 570 C-269.379 572.387 -270.773 574.759 -272.188 577.125 C-277.003 585.242 -281.698 593.427 -286.375 601.625 C-286.723 602.235 -287.071 602.845 -287.43 603.474 C-289.067 606.344 -290.703 609.214 -292.338 612.084 C-293.678 614.435 -295.02 616.784 -296.363 619.133 C-297.524 621.166 -298.672 623.206 -299.812 625.25 C-302.148 629.356 -304.738 633.297 -307.316 637.254 C-309 640 -309 640 -310.32 642.66 C-312.767 647.526 -315.555 652.181 -318.312 656.875 C-318.619 657.398 -318.619 657.398 -320.168 660.046 C-322.11 663.365 -324.055 666.682 -326 670 C-328.502 674.27 -331.002 678.541 -333.5 682.812 C-334.062 683.771 -334.625 684.729 -335.204 685.716 C-337.935 690.386 -340.603 695.077 -343.176 699.836 C-345.212 703.596 -347.333 707.24 -349.688 710.812 C-351.43 713.46 -353.019 716.039 -354.438 718.875 C-356.532 723.064 -358.974 727.004 -361.42 730.994 C-363.679 734.712 -365.818 738.473 -367.887 742.301 C-371.456 748.895 -375.297 755.316 -379.145 761.75 C-382.444 767.294 -385.593 772.896 -388.661 778.572 C-390.221 781.4 -391.91 784.116 -393.688 786.812 C-395.43 789.46 -397.019 792.039 -398.438 794.875 C-400.532 799.064 -402.974 803.004 -405.42 806.994 C-407.679 810.712 -409.818 814.473 -411.887 818.301 C-415.456 824.895 -419.297 831.316 -423.145 837.75 C-426.444 843.294 -429.593 848.896 -432.661 854.572 C-434.221 857.4 -435.91 860.116 -437.688 862.812 C-439.43 865.46 -441.019 868.039 -442.438 870.875 C-444.532 875.064 -446.974 879.004 -449.42 882.994 C-451.665 886.689 -453.794 890.427 -455.852 894.23 C-459.123 900.274 -462.58 906.201 -466.062 912.125 C-469.744 918.393 -473.414 924.655 -476.857 931.058 C-478 933 -478 933 -479.703 934.938 C-481 937 -481 937 -480 942 C-161.22 942 157.56 942 486 942 C487.159 936.207 485.952 934.43 482.938 929.812 C482.521 929.148 482.105 928.484 481.677 927.8 C480.842 926.469 480.003 925.141 479.157 923.817 C477.671 921.484 476.236 919.122 474.812 916.75 C474.342 915.966 473.871 915.183 473.387 914.375 C471.379 910.937 469.496 907.435 467.602 903.934 C455.914 882.525 443.394 861.482 430.75 840.625 C428.24 836.46 425.915 832.21 423.602 827.934 C411.914 806.525 399.394 785.482 386.75 764.625 C384.24 760.46 381.915 756.21 379.602 751.934 C367.914 730.525 355.394 709.482 342.75 688.625 C340.24 684.46 337.915 680.21 335.602 675.934 C323.914 654.525 311.394 633.482 298.75 612.625 C296.248 608.473 293.928 604.237 291.625 599.973 C288.828 594.857 285.91 589.81 283.006 584.754 C282.068 583.118 281.135 581.479 280.203 579.84 C275.764 572.034 271.264 564.263 266.75 556.5 C266.147 555.461 265.544 554.421 264.923 553.35 C260.082 545.041 260.082 545.041 257.758 541.609 C256.037 539.055 254.566 536.47 253.125 533.75 C251.167 530.109 249.148 526.532 247 523 C244.398 518.712 241.987 514.344 239.602 509.934 C230.135 492.594 220.097 475.494 209.656 458.727 C207.497 455.171 205.52 451.533 203.555 447.867 C200.796 442.779 197.889 437.773 195.006 432.754 C194.068 431.118 193.135 429.479 192.203 427.84 C183.581 412.678 174.891 397.545 165.664 382.742 C163.454 379.101 161.44 375.368 159.43 371.613 C158.017 369.031 156.529 366.515 155 364 C152.398 359.712 149.987 355.344 147.602 350.934 C138.138 333.6 128.11 316.5 117.664 299.742 C115.454 296.101 113.44 292.368 111.43 288.613 C109.58 285.233 107.58 281.954 105.578 278.662 C104.068 276.114 102.644 273.538 101.242 270.93 C97.983 264.927 94.574 259.02 91.125 253.125 C90.818 252.599 90.818 252.599 89.264 249.937 C85.484 243.481 81.621 237.091 77.664 230.742 C75.454 227.101 73.44 223.368 71.43 219.613 C70.017 217.031 68.529 214.515 67 212 C64.398 207.712 61.987 203.344 59.602 198.934 C53.689 188.103 47.378 177.491 41.152 166.839 C37.907 161.283 34.679 155.719 31.5 150.125 C27.94 143.869 24.253 137.698 20.508 131.551 C17.323 126.295 14.31 120.971 11.391 115.562 C9.644 112.345 7.832 109.17 6 106 C1.462 105.545 1.462 105.545 -0.555 107.529 Z " fill="currentColor" transform="translate(585,20)"/>
@@ -1006,14 +1023,14 @@ a.av-btn{display:inline-block;text-decoration:none}
 </div></aside>
 
 <section id="photographs"><div class="wrap">
-  <div class="section-head"><p class="sh-gr" lang="el">Φωτογραφίες</p><h2>Photographs</h2><p>In series · tap a photo to see it larger</p></div>
+  <div class="section-head"><p class="sh-gr" lang="el">Φωτογραφίες</p><h2>Photographs</h2></div>
   <div id="series"></div>
 </div></section>
 
 <section class="photo-break single" id="breakCarina" aria-label="Photograph" style="padding-block:0"></section>
 
 <section id="merch"><div class="wrap">
-  <div class="section-head"><p class="sh-gr" lang="el">Αναμνηστικά</p><h2>Merch</h2><p>On sale in Kypseli, Athens</p></div>
+  <div class="section-head"><p class="sh-gr" lang="el">Αναμνηστικά</p><h2>Merch</h2></div>
   <div class="products">
     <article class="prod">
       <div class="prod-img pc-pair" id="pcScene"><img class="pc-b" src="img/postcard-back-v2.jpg" loading="lazy" width="1400" height="993" alt="Postcard back with the Fading Athens logo, address lines, a stamp box and a QR code"><img class="pc-f" id="pcFront" src="img/postcard-front.jpg" loading="lazy" width="1400" height="995" alt="Postcard front: hand-drawn signs of Athens cinemas including Rex in red neon, Riviera, Cine Dexameni, Sine Flery, Sine Titania, Alma, Olympia, Ekran and Palace"></div>
@@ -1073,7 +1090,7 @@ a.av-btn{display:inline-block;text-decoration:none}
           <dt>Sat</dt><dd>11:00–17:00</dd>
           <dt>Sun</dt><dd>Closed</dd>
         </dl>
-        <a class="buy-map" href="https://maps.app.goo.gl/q9otrZePQMXYxZfw7" target="_blank" rel="noopener">Map →</a>
+        <a class="buy-map" href="https://maps.app.goo.gl/q9otrZePQMXYxZfw7" target="_blank" rel="noopener">Map</a>
       </div>
       <div class="shop">
         <p class="buy-place">Meteoritis</p>
@@ -1087,7 +1104,7 @@ a.av-btn{display:inline-block;text-decoration:none}
           <dt>Sat</dt><dd>10:00–20:30</dd>
           <dt>Sun</dt><dd>Closed</dd>
         </dl>
-        <a class="buy-map" href="https://www.google.com/maps/search/?api=1&amp;query=Meteoritis%2C%20Fokionos%20Negri%2068%2C%20Athens&amp;query_place_id=ChIJQ3h2ZomjoRQRNQgjI6F1Dbg" target="_blank" rel="noopener">Map →</a>
+        <a class="buy-map" href="https://www.google.com/maps/search/?api=1&amp;query=Meteoritis%2C%20Fokionos%20Negri%2068%2C%20Athens&amp;query_place_id=ChIJQ3h2ZomjoRQRNQgjI6F1Dbg" target="_blank" rel="noopener">Map</a>
       </div>
     </div>
   </div>
@@ -1099,7 +1116,7 @@ a.av-btn{display:inline-block;text-decoration:none}
   <div class="reel-head">
     <p class="gr" lang="el">Από το αρχείο</p>
     <h2>Athens in motion</h2>
-    <p class="body">From the archives: short silent films, shot on the same streets as the photographs. Tap one to watch it large.</p>
+    <p class="body">Short clips from the same streets. No sound.</p>
   </div>
   <div class="reel-row" id="reelRow" role="list"></div>
 </div></section>
@@ -1139,7 +1156,7 @@ a.av-btn{display:inline-block;text-decoration:none}
 </div></section>
 
 <section id="walk"><div class="wrap">
-  <div class="section-head"><p class="sh-gr" lang="el">Περίπατος στην πόλη</p><h2>Join the walk</h2><p>A 2-hour walking tour · Airbnb Original</p></div>
+  <div class="section-head"><p class="sh-gr" lang="el">Περίπατος στην πόλη</p><h2>Join the walk</h2></div>
   <div class="walk2">
     <div class="walk-intro">
       <h3>A Journey Through Athens’ Fading Beauty</h3>
@@ -1149,10 +1166,10 @@ a.av-btn{display:inline-block;text-decoration:none}
         <li>2 hours on foot</li><li>Mostly flat, moderate pace</li><li>Up to 6 guests</li><li>Ages 15 and up</li><li>Private groups welcome</li><li>Free cancellation up to a day before</li>
       </ul>
       <p class="walk-meet"><b>Meeting point</b> National Archaeological Museum, Athens</p>
-      <a class="cta" href="https://www.airbnb.com/experiences/5975704" target="_blank" rel="noopener">Book the walk on Airbnb →</a>
+      <a class="cta" href="https://www.airbnb.com/experiences/5975704" target="_blank" rel="noopener">Book the walk on Airbnb</a>
       <div class="walk-bespoke">
         <p><b>Your own walk</b> Steven is also happy to make bespoke walks, tailored to your personal interests: cinemas, signs, old hotels, a particular neighbourhood or anything else you’d like to explore.</p>
-        <a href="https://ig.me/u/fadingathens" target="_blank" rel="noopener">Ask about a tailored walk on Instagram →</a>
+        <a href="https://ig.me/u/fadingathens" target="_blank" rel="noopener">Ask about a tailored walk on Instagram</a>
       </div>
     </div>
     <div class="walk-mid">
@@ -1178,7 +1195,7 @@ a.av-btn{display:inline-block;text-decoration:none}
 </div></section>
 
 <section id="press"><div class="wrap">
-  <div class="section-head"><p class="sh-gr" lang="el">Στον Τύπο</p><h2>In the press</h2><p>Print and online</p></div>
+  <div class="section-head"><p class="sh-gr" lang="el">Στον Τύπο</p><h2>In the press</h2></div>
   <div class="feature">
     <div class="clips" aria-hidden="true">
       <img class="clip c4" src="img/press/k-spread.jpg" alt="" width="1174" height="762" loading="lazy">
@@ -1212,7 +1229,7 @@ a.av-btn{display:inline-block;text-decoration:none}
         <p>“…an undocumented timeline of anonymous Greek typography”</p>
       </blockquote>
       <p class="f-date">Issue 07 · City's Image · pp. 106–107 · print</p>
-      <button type="button" class="stk-shake fold-btn" data-open="foldout">See the fold-out ↗</button>
+      <button type="button" class="stk-shake fold-btn" data-open="foldout">See the fold-out</button>
     </div>
     <span class="sr-only">Photos of the magazine: the cover of Desired Landscapes issue 07, the issue open at the Fading Athens essay with the fold-out of twelve shopfront photographs by Steven A.J. Beijer, and the magazine's announcement card reading Athens, photos by Steven A.J. Beijer.</span>
   </div>
@@ -1226,7 +1243,7 @@ a.av-btn{display:inline-block;text-decoration:none}
       <h3 lang="el">Ένα ερωτικό γράμμα για την Αθήνα</h3>
       <p class="f-sub">A love letter to Athens in photographs: Manos Nomikos talks to Steven about arriving in Athens in 1996 to study, DJing in the city’s indie scene, why a city that never stops changing keeps pulling him back from Barcelona, and the neighbourhoods he loves most: Kypseli, Exarchia and Attiki.</p>
       <p class="f-date">28 November 2020 · online</p>
-      <a class="stk-shake fold-btn av-btn" href="https://www.athensvoice.gr/life/life-in-athens/692339/fading-athens-eikones-kai-stigmes-tis-athinas-poy-hanoyme/" target="_blank" rel="noopener">Read the interview ↗</a>
+      <a class="stk-shake fold-btn av-btn" href="https://www.athensvoice.gr/life/life-in-athens/692339/fading-athens-eikones-kai-stigmes-tis-athinas-poy-hanoyme/" target="_blank" rel="noopener">Read the interview</a>
     </div>
   </div>
   <div class="quotes">
@@ -1266,7 +1283,7 @@ a.av-btn{display:inline-block;text-decoration:none}
 </div></section>
 
 <section id="instagram"><div class="wrap">
-  <div class="section-head"><p class="sh-gr" lang="el">Στο Instagram</p><h2>On Instagram</h2><p>Latest posts · see all of them on Instagram</p></div>
+  <div class="section-head"><p class="sh-gr" lang="el">Στο Instagram</p><h2>On Instagram</h2></div>
   <div class="ig">
     <div class="ig-head">
       <a class="ig-avatar" href="https://www.instagram.com/fadingathens/" target="_blank" rel="noopener" aria-label="Fading Athens on Instagram"><!-- IG-AVATAR:START --><img src="img/ig-avatar.jpg" alt="" width="168" height="168"><!-- IG-AVATAR:END --></a>
@@ -1295,24 +1312,24 @@ a.av-btn{display:inline-block;text-decoration:none}
 </div></section>
 
 <section id="collaborate"><div class="wrap">
-  <div class="section-head"><p class="sh-gr" lang="el">Συνεργασίες</p><h2>Collaborate</h2><p>For brands and businesses</p></div>
+  <div class="section-head"><p class="sh-gr" lang="el">Συνεργασίες</p><h2>Collaborate</h2></div>
   <div class="walk">
     <p class="walk-lede">Brands looking to collaborate with Fading Athens can get in touch through Instagram. Send a message and Steven will get back to you.</p>
-    <a class="cta" href="https://ig.me/u/fadingathens/cp/FSsI6WiJ9/" target="_blank" rel="noopener">Message us on Instagram →</a>
+    <a class="cta" href="https://ig.me/u/fadingathens/cp/FSsI6WiJ9/" target="_blank" rel="noopener">Message us on Instagram</a>
   </div>
 </div></section>
 
 <section class="follow" style="padding-block:0"><div class="wrap">
   <div>
-    <h2>Keep up with Fading Athens</h2>
-    <p class="follow-sub">New photographs on Instagram, X and Facebook.</p>
-    <p class="follow-tip">Seen a sign that's about to disappear? <a href="https://ig.me/m/fadingathens" target="_blank" rel="noopener">Tell us on Instagram →</a></p>
+    <h2>Follow along</h2>
+    <p class="follow-sub">I post new photographs on Instagram first, then on X and Facebook.</p>
+    <p class="follow-tip">Know a sign that's about to go? <a href="https://ig.me/m/fadingathens" target="_blank" rel="noopener">Send me a message on Instagram</a> and I'll try to get there first.</p>
     <div class="copy"><span id="h">instagram.com/fadingathens</span><button id="copyBtn" type="button">Copy</button></div>
   </div>
   <div class="socials">
-    <a class="cta" href="https://www.instagram.com/fadingathens/" target="_blank" rel="noopener">Instagram @fadingathens →</a>
-    <a class="soc" href="https://x.com/FadingAthens" target="_blank" rel="noopener">X (Twitter) @FadingAthens →</a>
-    <a class="soc" href="https://www.facebook.com/fadingathens" target="_blank" rel="noopener">Facebook /fadingathens →</a>
+    <a class="cta" href="https://www.instagram.com/fadingathens/" target="_blank" rel="noopener">Instagram @fadingathens</a>
+    <a class="soc" href="https://x.com/FadingAthens" target="_blank" rel="noopener">X (Twitter) @FadingAthens</a>
+    <a class="soc" href="https://www.facebook.com/fadingathens" target="_blank" rel="noopener">Facebook /fadingathens</a>
   </div>
 </div></section>
 
@@ -1504,7 +1521,7 @@ function show(i){cur=(i+PHOTOS.length)%PHOTOS.length;var p=PHOTOS[cur];
   document.getElementById('vGr').textContent=p[2];var vc=document.getElementById('vClosed');vc.hidden=!isClosed(p[0]);document.getElementById('vEn').textContent=p[3];
   document.getElementById('vCount').textContent=(cur+1)+' / '+PHOTOS.length;
   try{history.replaceState(null,'','#photo/'+p[0])}catch(e){}document.getElementById('vShareNote').textContent='';
-  var vm=document.getElementById('vMap');if(p[5]){vm.href=p[5];vm.textContent=p[6]+' · Map →';vm.hidden=false}else{vm.hidden=true}var vp=document.getElementById('vPrint');vp.href='shop/#'+p[0];vp.hidden=!PRINT_IDS[p[0]]}
+  var vm=document.getElementById('vMap');if(p[5]){vm.href=p[5];vm.textContent=p[6]+' · Map';vm.hidden=false}else{vm.hidden=true}var vp=document.getElementById('vPrint');vp.href='shop/#'+p[0];vp.hidden=!PRINT_IDS[p[0]]}
 var SHOP_OPEN=true; /* prints shop: only prints live on Etsy (data/prints.json "etsy") */
 var PRINT_IDS={};if(SHOP_OPEN)try{fetch('data/prints.json').then(function(r){return r.json()}).then(function(l){l.forEach(function(e){if(e.etsy)PRINT_IDS[e.id]=1});if(!V.hidden){var vp=document.getElementById('vPrint');vp.hidden=!PRINT_IDS[PHOTOS[cur][0]]}}).catch(function(){})}catch(e){}
 function openV(i){lastFocus=document.activeElement;show(i);V.hidden=false;document.body.style.overflow='hidden';document.getElementById('vClose').focus()}
@@ -1583,7 +1600,7 @@ function showFilm(i){fcur=(i+FILMS.length)%FILMS.length;var f=FILMS[fcur];
   document.getElementById('fvGr').textContent=f.gr;document.getElementById('fvTitle').textContent=f.title;
   document.getElementById('fvBody').textContent=f.body;document.getElementById('fvDur').textContent=f.dur+' · no sound';
   var mw=document.getElementById('fvMapWrap'),m=document.getElementById('fvMap');
-  if(f.map){mw.hidden=false;m.href=f.map;m.textContent=(f.place||'Location')+' · Map →'}else{mw.hidden=true}
+  if(f.map){mw.hidden=false;m.href=f.map;m.textContent=(f.place||'Location')+' · Map'}else{mw.hidden=true}
 }
 function openFilm(i){fvLast=document.activeElement;fvOpen=true;tiles.forEach(function(v){v.pause()});
   FV.hidden=false;document.body.style.overflow='hidden';showFilm(i);document.getElementById('fvClose').focus()}
