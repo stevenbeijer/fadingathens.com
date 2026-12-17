@@ -126,7 +126,7 @@ PAGE = r"""<!doctype html>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:slnt,wght,FLAR,VOLM@-12..0,100..900,0..100,0..100&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:slnt,wght,FLAR,VOLM@-12..0,100..900,0..100,0..100&family=Poppins:wght@500;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--plaster:#fbfaf6;--plaster-2:#f2efe6;--line:#e4ded0;--ink:#1f1d1a;--muted:#5f5a52;--red:#c8321f;--yellow:#efb51c;--on-yellow:#1c1a14;--green:#1f5c40;--green-2:#2b7a55;--on-green:#f6f1e3;--card:#fff;--f:"Commissioner",system-ui,sans-serif}
 @media (prefers-color-scheme:dark){:root{--plaster:#141513;--plaster-2:#1d1e1b;--line:#33342f;--ink:#efe9dc;--muted:#a8a294;--red:#ff6b57;--yellow:#f2bf3a;--green:#123826;--green-2:#5fb388;--on-green:#f1ecdf;--card:#1d1e1b}}
@@ -306,6 +306,17 @@ fieldset{border:0;margin:0;padding:0}
  .order-box{padding:20px 0 0}.about{padding:22px 0 0}
  .sheet{border-radius:0}
 }
+/* walking-guide cover look (17 Dec): black shop header with red underline, Poppins headings */
+.shop-head{background:#1c1c1a;color:#fff;border-bottom:3px solid #e2402f;padding:22px clamp(16px,3vw,28px)!important;margin-bottom:8px}
+.shop-head h1{font:700 clamp(24px,3.4vw,38px)/.95 Poppins,sans-serif!important;text-transform:uppercase;letter-spacing:-.035em!important;color:#fff!important}
+.shop-head .tag,.shop-head .meta,.shop-head .meta li{color:rgba(255,255,255,.75)!important}
+.shop-head .meta b{color:#fff!important}
+.shop-head .avatar{color:#fff;fill:#fff;border-color:rgba(255,255,255,.3)!important;background:none!important}
+.shop-head .avatar svg{fill:#fff}
+.shop-head .pill{background:#fff!important;color:#1c1c1a!important}.shop-head .pill:hover{background:#e2402f!important;color:#fff!important}
+.shop-head .announce{color:#fff!important;border-color:rgba(255,255,255,.3)!important;background:none!important}.shop-head .announce *{color:inherit}
+.shop-body{border-top:0!important}
+.side h2,.order-box h2,.about h2{font:700 13px Poppins,sans-serif!important;text-transform:uppercase;letter-spacing:.04em!important}
 </style>
 </head>
 <body>
