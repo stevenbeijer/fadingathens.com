@@ -994,18 +994,18 @@ section .section-head p:not(.sh-gr){color:var(--muted)!important}
 <style>
 /* teaser for the self-guided Walking Edition (17 Dec): red card, white text */
 .walk-guide{display:grid;grid-template-columns:140px 1fr;gap:20px;margin-top:20px;padding:20px;background:#c8321f;color:#fff;box-shadow:0 14px 28px -18px rgba(0,0,0,.55)}
-.wg-cover{position:relative;aspect-ratio:3/4;overflow:hidden;background:#222}
+.wg-cover{container-type:inline-size;position:relative;aspect-ratio:9/16;align-self:start;overflow:hidden;background:#222}
 .wg-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.wg-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,8,6,0) 45%,rgba(10,8,6,.92) 100%)}
-.wg-t{position:absolute;left:10px;bottom:10px;z-index:2;font:700 20px/.9 Poppins,sans-serif;text-transform:uppercase;letter-spacing:-.035em;color:#fff}
-.wg-lg{position:absolute;z-index:2;top:10px;right:10px;width:30px;height:auto;color:#fff;fill:#fff}
-.wg-t em{display:block;font-style:normal;color:#ff8a78}
+.wg-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,8,6,0) 55%,rgba(10,8,6,.95) 100%)}
+.wg-t{position:absolute;left:7cqw;bottom:8cqw;z-index:2;font:800 11cqw/.92 Poppins,sans-serif;text-transform:uppercase;letter-spacing:-.045em;color:#fff;white-space:nowrap}
+.wg-lg{position:absolute;z-index:2;right:7cqw;bottom:25cqw;width:20cqw;height:auto;color:#fff;fill:#fff}
+.wg-t em{display:block;font-style:normal;color:#d4452f}
 .wg-text .wg-kick{margin:0 0 8px;font:600 11.5px Poppins,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;opacity:.85}
 .wg-text h4{margin:0 0 8px;font:700 21px/1.12 Poppins,sans-serif;color:#fff}
 .wg-text p{margin:0 0 14px;font-size:14.5px;line-height:1.55;color:#fff}
 .wg-text a{display:inline-block;padding:9px 16px;border-radius:999px;background:#fff;color:#1c1c1a;font-size:14px;font-weight:600;text-decoration:none}
 .wg-text a:hover{background:#1c1c1a;color:#fff}
-@media (max-width:420px){.walk-guide{grid-template-columns:96px 1fr;gap:14px;padding:16px}.wg-t{font-size:14px}.wg-text h4{font-size:18px}}
+@media (max-width:420px){.walk-guide{grid-template-columns:96px 1fr;gap:14px;padding:16px}.wg-text h4{font-size:18px}}
 </style>
 <style>
 /* coming-soon stamp + arrow beside the teaser card, wide screens only (17 Dec, option A) */
