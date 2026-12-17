@@ -979,11 +979,12 @@ header.hero .hero-gr{border-left-color:rgba(255,255,255,.25)!important}
 header.hero .ig-pill{background:#fff!important;color:#1c1c1a!important}
 header.hero .ig-pill:hover{background:#e2402f!important;color:#fff!important}
 body{counter-reset:sec}
-section .section-head{counter-increment:sec;background:#1c1c1a!important;border:0!important;border-bottom:3px solid #e2402f!important;padding:14px 20px 12px!important;margin-bottom:22px!important;display:flex!important;align-items:baseline;gap:14px;flex-direction:row!important}
-section .section-head::before{content:counter(sec,decimal-leading-zero);font:700 32px/1 Poppins,sans-serif;color:#e2402f}
-section .section-head h2{font:700 19px/1.1 Poppins,sans-serif!important;text-transform:uppercase!important;letter-spacing:.01em!important;color:#fff!important;margin:0!important}
-section .section-head .sh-gr{order:3;color:rgba(255,255,255,.6)!important;font:500 13px Poppins,sans-serif!important;margin:0 0 auto 0!important;margin-left:auto!important}
-section .section-head p:not(.sh-gr){color:rgba(255,255,255,.7)!important}
+section .section-head{counter-increment:sec;position:relative;background:none!important;border:0!important;border-top:3px solid var(--ink)!important;padding:14px 0 0!important;margin-bottom:26px!important;display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:baseline;gap:14px}
+section .section-head::after{content:"";position:absolute;left:0;top:-3px;width:64px;height:3px;background:#e2402f}
+section .section-head::before{content:counter(sec,decimal-leading-zero);font:700 14px Poppins,sans-serif;color:#e2402f}
+section .section-head h2{order:0!important;font:700 clamp(22px,3vw,28px)/1.05 Poppins,sans-serif!important;text-transform:uppercase!important;letter-spacing:-.02em!important;color:var(--ink)!important;margin:0!important}
+section .section-head .sh-gr{order:3!important;margin:0 0 0 auto!important;flex-basis:auto!important;color:var(--muted)!important;font:500 13px Poppins,sans-serif!important;font-style:normal!important;letter-spacing:0!important;text-transform:none!important}
+section .section-head p:not(.sh-gr){color:var(--muted)!important}
 </style>
 </head>
 <body>
