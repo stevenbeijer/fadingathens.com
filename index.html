@@ -979,9 +979,9 @@ header.hero .hero-gr{border-left-color:rgba(255,255,255,.25)!important}
 header.hero .ig-pill{background:#fff!important;color:#1c1c1a!important}
 header.hero .ig-pill:hover{background:#e2402f!important;color:#fff!important}
 body{counter-reset:sec}
-section .section-head{counter-increment:sec;position:relative;background:none!important;border:0!important;border-top:3px solid var(--ink)!important;padding:14px 0 0!important;margin-bottom:26px!important;display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:baseline;gap:14px}
+section .section-head{position:relative;background:none!important;border:0!important;border-top:3px solid var(--ink)!important;padding:14px 0 0!important;margin-bottom:26px!important;display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:baseline;gap:14px}
 section .section-head::after{content:"";position:absolute;left:0;top:-3px;width:64px;height:3px;background:#e2402f}
-section .section-head::before{content:counter(sec,decimal-leading-zero);font:700 14px Poppins,sans-serif;color:#e2402f}
+section .section-head::before{content:none!important}
 section .section-head h2{order:0!important;font:700 clamp(22px,3vw,28px)/1.05 Poppins,sans-serif!important;text-transform:uppercase!important;letter-spacing:-.02em!important;color:var(--ink)!important;margin:0!important}
 section .section-head .sh-gr{order:3!important;margin:0 0 0 auto!important;flex-basis:auto!important;color:var(--muted)!important;font:500 13px Poppins,sans-serif!important;font-style:normal!important;letter-spacing:0!important;text-transform:none!important}
 section .section-head p:not(.sh-gr){color:var(--muted)!important}
