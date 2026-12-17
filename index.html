@@ -1010,6 +1010,7 @@ section .section-head p:not(.sh-gr){color:var(--muted)!important}
 <style>
 /* coming-soon stamp + arrow beside the teaser card, wide screens only (17 Dec, option A) */
 .walk-guide{position:relative}
+.wg-note{display:none}@media(min-width:901px){.wg-note{display:block;position:absolute;left:124px;top:calc(22% + 132px);width:270px;margin:0;font:700 18px/1.25 Poppins,sans-serif;color:var(--sign-red);letter-spacing:-.01em}.wg-note em{font-style:normal;display:block;color:var(--ink)}}
 .wg-x{display:none}
 @media (min-width:901px){
 .wg-x{display:block;position:absolute;left:calc(100% + 18px);top:0;bottom:0;width:380px;pointer-events:none;color:var(--sign-red)}
@@ -1245,7 +1246,7 @@ section .section-head p:not(.sh-gr){color:var(--muted)!important}
           <p>The Fading Athens walk to do on your own, at your own pace: about two hours on foot, a route map, and a list of things to find along the way. It starts at Victoria metro.</p>
           <a href="https://www.instagram.com/fadingathens/" target="_blank" rel="noopener">Follow for the launch</a>
         </div>
-        <div class="wg-x" aria-hidden="true"><svg viewBox="0 0 150 120"><path d="M110 42 C 96 6, 36 14, 19 78" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M14 96 L27.6 78.5 L9.8 73.6 Z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg><div class="wg-stamp">Coming<br>soon<small>Walking Edition No. 01</small></div></div>
+        <div class="wg-x" aria-hidden="true"><svg viewBox="0 0 150 120"><path d="M110 42 C 96 6, 36 14, 19 78" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M14 96 L27.6 78.5 L9.8 73.6 Z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg><div class="wg-stamp">Coming<br>soon<small>Walking Edition No. 01</small></div><p class="wg-note">Can’t join a walk?<em>Walk it yourself with the guide.</em></p></div>
       </div>
     </div>
     <div class="walk-mid">
