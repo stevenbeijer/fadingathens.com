@@ -1378,17 +1378,8 @@ nav.top .navright{flex:1;display:flex;justify-content:space-between;align-items:
       <footer>Athens Voice · 2021</footer>
     </blockquote>
   </div>
+  <p class="more-press">More press</p>
   <ul class="press">
-    <li><div class="p-row">
-      <span class="p-date">12 Feb 2023</span>
-      <span class="p-outlet">K · Kathimerini</span>
-      <span class="p-title" lang="el">Ερωτευμένοι με την Αθήνα<small lang="en">In love with Athens · Sunday magazine, issue 1.028, pp. 16–19 · print</small></span>
-      <span class="p-go" aria-hidden="true"></span></div></li>
-    <li><a href="https://desired-landscapes.com/products/issue-07" target="_blank" rel="noopener">
-      <span class="p-date">Issue 07</span>
-      <span class="p-outlet">Desired Landscapes</span>
-      <span class="p-title">Fading Athens<small>City's Image · essay p. 106, fold-out of twelve shopfronts from p. 107 · print magazine</small></span>
-      <span class="p-go" aria-hidden="true">→</span></a></li>
     <li><a href="https://www.athensvoice.gr/life/life-in-athens/716146/7-instagram-profil-gia-tin-athina-kai-tin-street-fotografia/" target="_blank" rel="noopener">
       <span class="p-date">2 Jun 2021</span>
       <span class="p-outlet">Athens Voice</span>
@@ -1398,11 +1389,6 @@ nav.top .navright{flex:1;display:flex;justify-content:space-between;align-items:
       <span class="p-date">3 Jun 2021</span>
       <span class="p-outlet">Nextdeal</span>
       <span class="p-title">Instagramers για τις γειτονιές της Αθήνας<small>Instagrammers on Athens neighbourhoods · republished from Athens Voice</small></span>
-      <span class="p-go" aria-hidden="true">→</span></a></li>
-    <li><a href="https://www.athensvoice.gr/life/life-in-athens/692339/fading-athens-eikones-kai-stigmes-tis-athinas-poy-hanoyme/" target="_blank" rel="noopener">
-      <span class="p-date">28 Nov 2020</span>
-      <span class="p-outlet">Athens Voice</span>
-      <span class="p-title">Fading Athens: Ένα ερωτικό γράμμα για την Αθήνα σε φωτογραφίες<small>A love letter to Athens in photographs · feature by Manos Nomikos</small></span>
       <span class="p-go" aria-hidden="true">→</span></a></li>
   </ul>
 </div></section>
@@ -1863,5 +1849,33 @@ box.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)
  f.src=D[b.dataset.v][0];f.alt=D[b.dataset.v][1]})})();
 </script>
 <script>(function(){var d=document.documentElement,im=document.querySelector('.hero-img img'),a=document.getElementById('sprayanim'),done=0;function go(){if(done)return;done=1;setTimeout(function(){d.classList.add('spray-go');try{if(a&&a.beginElement)a.beginElement()}catch(e){}},250)}if(matchMedia('(prefers-reduced-motion:reduce)').matches){d.classList.add('spray-go');return}if(im&&!im.complete)im.addEventListener('load',go,{once:true});else go();setTimeout(function(){done=0;go()},4000)})()</script>
+<style>/* polish (25 Dec): phone menu fade, photo counts + progress, matching headings */
+@media (max-width:600px){
+ nav.top .navlinks{gap:14px!important;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}
+ nav.top .navlinks.at-end{-webkit-mask-image:none;mask-image:none}
+}
+.series-title .count{display:inline!important;order:3;font:400 13px/1 var(--body);color:var(--muted);letter-spacing:0}
+.series-head{position:relative}
+.series-head .prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--sign-red)}
+.more-press{margin:40px 0 8px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+
+#about .about h2,#market .reel-head h2{position:relative;font:700 clamp(22px,3vw,28px)/1.05 Poppins,sans-serif!important;text-transform:uppercase!important;letter-spacing:-.02em!important;border:0!important;border-top:3px solid var(--ink)!important;padding-top:14px!important}
+#about .about h2::after,#market .reel-head h2::after{content:"";position:absolute;left:0;top:-3px;width:64px;height:3px;background:#e2402f}
+#market .reel-head{max-width:none}#market .reel-head{position:relative}#market .reel-head .gr{position:absolute;right:0;top:22px;margin:0;font:500 13px Poppins,sans-serif!important}
+</style>
+<script>
+addEventListener('load',function(){
+ var n=document.querySelector('nav.top .navlinks');
+ function ne(){n.classList.toggle('at-end',n.scrollLeft+n.clientWidth>=n.scrollWidth-2)}
+ n.addEventListener('scroll',ne,{passive:true});ne();
+ document.querySelectorAll('.series').forEach(function(s){
+  var st=s.querySelector('.strip'),h=s.querySelector('.series-head'),k=st.querySelectorAll('.shot').length;
+  s.querySelector('.count').textContent=k+' photographs';
+  var p=document.createElement('i');p.className='prog';h.appendChild(p);
+  function up(){p.style.width=Math.min(100,(st.scrollLeft+st.clientWidth)/st.scrollWidth*100)+'%'}
+  st.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up();setTimeout(up,1500);
+ });
+});
+</script>
 </body>
 </html>
