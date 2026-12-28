@@ -143,7 +143,7 @@ def update_profile(page, feed):
     if fo is not None:
         stats = f"<strong>{fo:,}</strong> followers"
         if fg is not None:
-            stats += f" · <strong>{fg:,}</strong> following"
+            stats += f", <strong>{fg:,}</strong> following"
         page = replace_between(page, "IG-STATS", stats)
     bio = (feed.get("biography") or "").strip()
     if bio:

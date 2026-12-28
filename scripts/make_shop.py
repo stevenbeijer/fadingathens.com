@@ -126,7 +126,7 @@ PAGE = r"""<!doctype html>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:slnt,wght,FLAR,VOLM@-12..0,100..900,0..100,0..100&family=Poppins:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=GFS+Neohellenic:ital,wght@0,400;0,700;1,400;1,700&family=Commissioner:slnt,wght,FLAR,VOLM@-12..0,100..900,0..100,0..100&display=swap">
 <style>
 :root{color-scheme:light dark;--plaster:#fbfaf6;--plaster-2:#f2efe6;--line:#e4ded0;--ink:#1f1d1a;--muted:#5f5a52;--red:#c8321f;--yellow:#efb51c;--on-yellow:#1c1a14;--green:#1f5c40;--green-2:#2b7a55;--on-green:#f6f1e3;--card:#fff;--f:"Commissioner",system-ui,sans-serif}
 @media (prefers-color-scheme:dark){:root{--plaster:#141513;--plaster-2:#1d1e1b;--line:#33342f;--ink:#efe9dc;--muted:#a8a294;--red:#ff6b57;--yellow:#f2bf3a;--green:#123826;--green-2:#5fb388;--on-green:#f1ecdf;--card:#1d1e1b}}
@@ -308,7 +308,7 @@ fieldset{border:0;margin:0;padding:0}
 }
 /* walking-guide cover look (17 Dec): black shop header with red underline, Poppins headings */
 .shop-head{background:#1c1c1a;color:#fff;border-bottom:3px solid #e2402f;padding:22px clamp(16px,3vw,28px)!important;margin-bottom:8px}
-.shop-head h1{font:700 clamp(24px,3.4vw,38px)/.95 Poppins,sans-serif!important;text-transform:uppercase;letter-spacing:-.035em!important;color:#fff!important}
+.shop-head h1{font:700 clamp(24px,3.4vw,38px)/.95 "GFS Neohellenic",serif!important;text-transform:uppercase;letter-spacing:-.035em!important;color:#fff!important}
 .shop-head .tag,.shop-head .meta,.shop-head .meta li{color:rgba(255,255,255,.75)!important}
 .shop-head .meta b{color:#fff!important}
 .shop-head .avatar{color:#fff;fill:#fff;border-color:rgba(255,255,255,.3)!important;background:none!important}
@@ -316,7 +316,15 @@ fieldset{border:0;margin:0;padding:0}
 .shop-head .pill{background:#fff!important;color:#1c1c1a!important}.shop-head .pill:hover{background:#e2402f!important;color:#fff!important}
 .shop-head .announce{color:#fff!important;border-color:rgba(255,255,255,.3)!important;background:none!important}.shop-head .announce *{color:inherit}
 .shop-body{border-top:0!important}
-.side h2,.order-box h2,.about h2{font:700 13px Poppins,sans-serif!important;text-transform:uppercase;letter-spacing:.04em!important}
+.side h2,.order-box h2,.about h2{font:700 13px "GFS Neohellenic",serif!important;text-transform:uppercase;letter-spacing:.04em!important}
+/* design pass (28 Dec), same as the main page */
+:root{--f:"GFS Neohellenic",serif}
+body{font-family:var(--f);word-spacing:-.05em}
+body *{font-size-adjust:.49!important}
+.pill,.sort select,.c-tag,.sec{border-radius:3px!important}
+.shop-head h1{letter-spacing:.01em!important}
+.steps .n{font-size-adjust:none!important}
+.side h2,.order-box h2,.about h2{letter-spacing:.09em!important}
 </style>
 </head>
 <body>
@@ -336,7 +344,7 @@ fieldset{border:0;margin:0;padding:0}
     <div class="head-cta">
       <a class="pill" href="https://www.etsy.com/shop/FadingAthens" target="_blank" rel="noopener">Visit the shop on Etsy ↗</a>
     </div>
-    <p class="announce"><span class="etsy-dot" aria-hidden="true">↗</span><span><b>Every order goes through Etsy.</b> Browse the prints here, then click “Order on Etsy” to choose the size, see the shipping cost and pay in the Fading Athens shop on Etsy.</span></p>
+    <p class="announce"><span><b>Every order goes through Etsy.</b> Browse the prints here, then click “Order on Etsy” to choose the size, see the shipping cost and pay in the Fading Athens shop on Etsy.</span></p>
   </header>
   <div class="shop-body">
     <aside class="side">
@@ -371,7 +379,7 @@ fieldset{border:0;margin:0;padding:0}
     <div><h3>Places that are gone</h3><p>Several of the shops, hotels and stations in these prints have since closed for good. The photograph is what is left of them.</p></div>
   </div>
 </section>
-<footer class="foot"><div class="wrap">© Steven A.J. Beijer · Fading Athens · <a href="../">fadingathens.com</a></div></footer>
+<footer class="foot"><div class="wrap">© Steven A.J. Beijer, Fading Athens. <a href="../">fadingathens.com</a></div></footer>
 
 <div class="panel" id="panel" hidden role="dialog" aria-modal="true" aria-labelledby="pName">
   <div class="sheet">
@@ -381,8 +389,8 @@ fieldset{border:0;margin:0;padding:0}
       <p class="p-price" id="pTotal"></p>
       <h2 id="pName"></h2>
       <p class="p-cap" id="pCap"></p>
-      <p class="p-closed" id="pClosed" hidden><span lang="el">Έκλεισε</span> · This place has closed</p>
-      <div class="field"><p class="lab">Sizes and prices <span>· choose on Etsy</span></p><ul class="sizes" id="pSizes"></ul></div>
+      <p class="p-closed" id="pClosed" hidden><span lang="el">Έκλεισε</span>. This place has closed</p>
+      <div class="field"><p class="lab">Sizes and prices <span>(choose on Etsy)</span></p><ul class="sizes" id="pSizes"></ul></div>
       <fieldset hidden><div id="pFrames"></div></fieldset>
       <a class="pill solid buy" id="pBuy" href="#" role="button">Order on Etsy</a>
       <p class="via">Opens this print in the Fading Athens shop on Etsy, where you choose the size, see shipping and pay.</p>
@@ -405,7 +413,7 @@ function update(){var s=D.sizes[0];
   b.textContent=url?(cur.etsy?'Order on Etsy ↗':'Order this print'):'Not available online';b.classList.toggle('off',!url);if(url)b.removeAttribute('aria-disabled');else b.setAttribute('aria-disabled','true')}
 function openP(id,push){cur=byId[id];if(!cur)return;last=document.activeElement;
   document.getElementById('pImg').src='../'+cur.img;document.getElementById('pImg').alt=cur.alt;
-  document.getElementById('pName').textContent=cur.name+' · Fine art print'+(cur.max==='l'?'':', up to 30 × 40 cm');
+  document.getElementById('pName').textContent=cur.name+', fine art print'+(cur.max==='l'?'':', up to 30 × 40 cm');
   document.getElementById('pCap').textContent=cur.cap;document.getElementById('pClosed').hidden=true;
   document.getElementById('pSizes').innerHTML=sizeList();
   update();P.hidden=false;document.body.style.overflow='hidden';document.getElementById('pClose').focus();
