@@ -78,7 +78,7 @@
 </style>
 <title>Fading Athens | Hand-painted signs and shuttered shops of Athens</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,700&family=Commissioner:slnt,wght,FLAR,VOLM@-12..0,100..900,0..100,0..100&family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,700&family=Commissioner:slnt,wght,FLAR,VOLM@-12..0,100..900,0..100,0..100&family=Caveat:wght@500&family=Sofia+Sans+Extra+Condensed:wght@800&display=swap">
 <style>
 /* Layout: a walk down one street — sign + photo hero, a contact-sheet wall of photographs, the market at dusk, the streets, the photographer. */
 :root{
@@ -1445,7 +1445,7 @@ nav.top .navright{flex:1;display:flex;justify-content:space-between;align-items:
   </div>
 </div></section>
 
-<footer><div class="wrap"><a class="logo" href="./" aria-label="Fading Athens, back to top"><svg class="logo-mark" viewBox="0 0 1197 1628" aria-hidden="true"><use href="#fa-logo"/></svg></a><span>Photographs © Steven A.J. Beijer</span><span>Athens, Greece</span></div></footer>
+<footer><div class="wrap"><a class="logo" href="./" aria-label="Fading Athens, back to top"><svg class="logo-mark" viewBox="0 0 1197 1628" aria-hidden="true"><use href="#fa-logo"/></svg></a><span>Photographs © Steven A.J. Beijer</span><span>Athens, Greece</span><span class="flinks"><a href="https://www.instagram.com/fadingathens/" target="_blank" rel="noopener">Instagram</a> <a href="mailto:stevenbeijer@gmail.com">stevenbeijer@gmail.com</a> <a href="https://x.com/FadingAthens" target="_blank" rel="noopener">X</a> <a href="https://www.facebook.com/fadingathens" target="_blank" rel="noopener">Facebook</a></span></div></footer>
 
 <div class="viewer foldview" id="foldout" hidden role="dialog" aria-modal="true" aria-label="Desired Landscapes fold-out">
   <div class="bar"><span>The Desired Landscapes 07 fold-out</span><button type="button" class="fold-close">Close</button></div>
@@ -1987,5 +1987,59 @@ header.hero .statement{line-height:1.06!important}
 #walk .section-head,#instagram .section-head{justify-content:flex-start!important}
 #walk .section-head .sh-gr,#instagram .section-head .sh-gr{margin:0!important}
 </style>
+<!-- layout: one view per menu item (28 Dec) -->
+<style>
+body:not([data-v="home"]) .as-seen{display:none!important}
+.nshop{display:inline-block;margin:0 0 14px;font-weight:700;color:inherit}
+.flinks{display:flex;flex-wrap:wrap;gap:6px 18px}.flinks a{color:inherit}
+nav.top .navlinks a:after{transform:scaleX(0)!important}nav.top .navlinks a:hover:after,nav.top .navlinks a[aria-current="page"]:after{transform:scaleX(1)!important}
+header.hero .statement,header.hero .statement-gr{font-family:'Sofia Sans Extra Condensed','Alegreya',serif!important;font-weight:800!important;font-stretch:normal!important}
+header.hero .statement{font-size:clamp(39px,6.4vw,88px)!important}
+header.hero .statement-gr{font-size:clamp(28px,2.6vw,36px)!important;line-height:1.15!important}
+body[data-v] > section, body[data-v] > header.hero{display:none!important}
+body[data-v="home"] > header.hero{display:block!important}
+body[data-v="home"] > #new-home, body[data-v="series"] > #new-series, body[data-v="films"] > #market,
+body[data-v="walks"] > #walk, body[data-v="shop"] > #merch, body[data-v="about"] > #about, body[data-v="about"] > #press, body[data-v="about"] > #collaborate{display:block!important}
+#new-home,#new-series{padding:8px 8px 14px!important}
+.nb{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}
+.nh{display:flex;gap:10px;align-items:baseline;padding:8px 0 5px}.nh b{font:700 20px/1.3 Alegreya,serif}.nh small{font-size:15px;color:var(--muted)}.nh a{margin-left:auto;color:inherit;font-size:15px}
+.nm{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:3px;aspect-ratio:3/2}
+.nm img,.nf img{width:100%;height:100%;object-fit:cover;display:block;min-height:0;cursor:pointer}.nm img:first-child{grid-row:span 2}
+.nfilms{background:#1d1c19;color:#fbfaf7;margin:14px -8px -14px;padding:4px 8px 10px}.nf{display:grid;grid-template-columns:repeat(8,1fr);gap:3px}.nf img{aspect-ratio:9/14;height:auto}
+.nw{columns:4;column-gap:8px}.nw figure{margin:0 0 8px;break-inside:avoid;position:relative;cursor:pointer}.nw img{width:100%;display:block}
+.nc{position:absolute;left:8px;bottom:8px;background:rgba(29,28,25,.82);color:#fff;font-size:15px;border-radius:20px;padding:2px 10px}.nc:before{content:"● ";color:#e8503a}
+@media(max-width:700px){.nb{grid-template-columns:1fr}.nf{grid-template-columns:repeat(4,1fr)}.nw{columns:2}}
+</style>
+<script>
+(function(){
+var CV={'Signs':'travel-service','Cinemas and theatres':'ekran','Shopfronts':'foto-slides','Old cafés':'zitsa','Hotels':'hotel-oneiro','Behind closed doors':'marble-staircase','Houses and facades':'blue-door','Streets and arcades':'kipseli-mercedes','On the walls':'kubrick-mural','Views':'acropolis-dusk'};
+function slug(n){return 's-'+SERIES[n].en.toLowerCase().replace(/[^a-z]+/g,'-')}
+function img(k){var p=PHOTOS[idxOf[k]];return '<img src="img/row/'+k+'.jpg" onerror="this.onerror=null;this.src=\'img/'+k+'.jpg\'" data-k="'+k+'" loading="lazy" tabindex="0" role="button" alt="'+String(p?p[4]:'').replace(/"/g,'&quot;')+'">'}
+var home=document.createElement('section');home.id='new-home';
+var h='<div class="nb">';
+SERIES.forEach(function(s,n){var c=s.ids.indexOf(CV[s.en])>-1?CV[s.en]:s.ids[0];var p=[c].concat(s.ids.filter(function(k){return k!==c}).slice(0,4));
+h+='<div><div class="nh"><b>'+s.en+'</b><small lang="el">'+s.gr+'</small><a href="#'+slug(n)+'">All '+s.ids.length+'</a></div><div class="nm">'+p.map(img).join('')+'</div></div>'});
+h+='</div><div class="nfilms"><div class="nh"><b>Athens in motion</b><a href="#films">All '+FILMS.length+' films</a></div><div class="nf">'+FILMS.slice(0,8).map(function(f,i){return '<img src="img/sm/'+f.src+'-poster.jpg" onerror="this.onerror=null;this.src=\'img/'+f.src+'-poster.jpg\'" data-f="'+i+'" tabindex="0" role="button" alt="'+f.title+'" loading="lazy">'}).join('')+'</div></div>';
+home.innerHTML=h;
+var ser=document.createElement('section');ser.id='new-series';
+var foot=document.querySelector('body > footer');document.body.insertBefore(home,foot);document.body.insertBefore(ser,foot);
+var mw=document.querySelector('#merch > .wrap');if(mw)mw.insertAdjacentHTML('afterbegin','<a class="nshop" href="shop/">Prints are in the print shop</a>');
+document.querySelector('.navlinks').innerHTML='<a href="#home">Photos</a><a href="#walks">Walks</a><a href="#shop">Shop</a><a href="#about">About</a>';
+var NAV={home:'home',series:'home',films:'home',walks:'walks',shop:'shop',about:'about'};
+function mark(){document.querySelectorAll('.navlinks a').forEach(function(a){if(a.getAttribute('href')==='#'+NAV[document.body.dataset.v])a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
+var alias={'':'home','home':'home','photographs':'home','walks':'walks','walk':'walks','shop':'shop','merch':'shop','about':'about','press':'about','collaborate':'about','films':'films','market':'films'};
+function route(){var x=location.hash.slice(1);if(/^photo\//.test(x)){if(!document.body.dataset.v){document.body.dataset.v='home';mark()}return}
+var n=SERIES.findIndex(function(s,i){return slug(i)===x});
+if(n>-1){var s=SERIES[n];ser.innerHTML='<p><a href="#home" style="color:inherit">All series</a></p><div class="nh"><b>'+s.en+'</b><small lang="el">'+s.gr+'</small><small>'+s.ids.length+' photographs</small></div><div class="nw">'+s.ids.map(function(k){return '<figure>'+img(k)+(isClosed(k)?'<span class="nc">Closed for good</span>':'')+'</figure>'}).join('')+'</div>';document.body.dataset.v='series'}
+else if(alias[x]){document.body.dataset.v=alias[x]}else return;
+mark();window.scrollTo({top:0,behavior:'instant'});if(x==='press'||x==='collaborate')setTimeout(function(){document.getElementById(x).scrollIntoView({behavior:'instant'})},80);setTimeout(function(){window.dispatchEvent(new Event('resize'))},50)}
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches('#new-home img[role=button],#new-series img[role=button]')){e.preventDefault();e.target.click()}});
+document.addEventListener('click',function(e){var t=e.target;
+if(t.dataset&&t.dataset.f!==undefined){openFilm(+t.dataset.f);return}
+var fig=t.closest('#new-home img[data-k],#new-series figure');if(fig){var k=fig.dataset.k||fig.querySelector('img').dataset.k;openV(idxOf[k])}});
+window.addEventListener('hashchange',route);route();
+window.addEventListener('load',function(){if(/^#(walk|merch|about|photographs)$/.test(location.hash))setTimeout(function(){window.scrollTo({top:0,behavior:'instant'})},60)});
+})();
+</script>
 </body>
 </html>
